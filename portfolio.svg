@@ -1,75 +1,76 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="1200px" height="570px" font-size="16px">
+<svg xmlns="http://www.w3.org/2000/svg" 
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     font-family="ConsolasFallback,Consolas,monospace" 
+     width="985px" 
+     height="570px" 
+     font-size="16px">
 <style>
 @font-face {
 src: local('Consolas'), local('Consolas Bold');
 font-family: 'ConsolasFallback';
 font-display: swap;
--webkit-size-adjust: 109%;
-size-adjust: 109%;
 }
 .key {fill: #ffa657;}
-.value {fill: #a5d6ff;}
+.value {fill: #79c0ff;}
 .addColor {fill: #3fb950;}
 .delColor {fill: #f85149;}
-.cc {fill: #616e7f;}
+.cc {fill: #8b949e;}
 text, tspan {white-space: pre;}
 .ascii {letter-spacing: 0.15em;}
 </style>
-<rect width="1200px" height="565px" fill="#161b22" rx="15"/>
-<text x="50" y="30" fill="#c9d1d9" class="ascii">
-<tspan x="50" y="30">                  @===========**@@         </tspan>
-<tspan x="50" y="50">          @===%@ @============+****@       </tspan>
-<tspan x="50" y="70">     @     @======#==============*****     </tspan>
-<tspan x="50" y="90">      @========-==-+---=%@@@%@@@%+*%---</tspan>
-<tspan x="50" y="110">    @=@===================#==%@@@@**@      </tspan>
-<tspan x="50" y="130">   @::========+*::::%@===========***%      </tspan>
-<tspan x="50" y="150">    @=#::::@==================*@-----::@   </tspan>
-<tspan x="50" y="170">  :::@@===@%==================***** =-+@   </tspan>
-<tspan x="50" y="190">:::::%#=+========+-=-==========****        </tspan>
-<tspan x="50" y="210">    @   @+::====================***@       </tspan>
-<tspan x="50" y="230">      =::  ==========-==-======**+*@*--::  </tspan>
-<tspan x="50" y="250">     #%@    @=:=====@==%%=======***        </tspan>
-<tspan x="50" y="270">            @   @==-@-:+*=======*@*        </tspan>
-<tspan x="50" y="290">              ::@@=======-=%@****@         </tspan>
-<tspan x="50" y="310">            @@     ====@*::::=@@*@         </tspan>
-<tspan x="50" y="330">                    =======%=@**   :       </tspan>
-<tspan x="50" y="350">                 ::* ======*#**@@-:        </tspan>
-<tspan x="50" y="370">                    =======**@             </tspan>
-<tspan x="50" y="390">                    @==*==*#-              </tspan>
-<tspan x="50" y="410">                  @+====#*@                </tspan>
-<tspan x="50" y="430">                   @===*%                  </tspan>
-<tspan x="50" y="450">                   ====*                   </tspan>
-<tspan x="50" y="470">                  @===-                    </tspan>
-<tspan x="50" y="490">                   ==+                     </tspan>
-<tspan x="50" y="510">                   ==*                     </tspan>
-<tspan x="50" y="530">                    =%                     </tspan>
-<tspan x="50" y="550">                     +                     </tspan>
+<rect width="985px" height="540px" fill="#161b22" rx="15"/>
+<text x="15" y="30" fill="#c9d1d9" class="ascii">
+<tspan x="15" y="30">                  @===========**@@         </tspan>
+<tspan x="15" y="50">          @===%@ @============+****@       </tspan>
+<tspan x="15" y="70">     @     @======#==============*****     </tspan>
+<tspan x="15" y="90">      @========-==-+---=%@@@%@@@%+*%---</tspan>
+<tspan x="15" y="110">    @=@===================#==%@@@@**@      </tspan>
+<tspan x="15" y="130">   @::========+*::::%@===========***%      </tspan>
+<tspan x="15" y="150">    @=#::::@==================*@-----::@   </tspan>
+<tspan x="15" y="170">  :::@@===@%==================***** =-+@   </tspan>
+<tspan x="15" y="190">:::::%#=+========+-=-==========****        </tspan>
+<tspan x="15" y="210">    @   @+::====================***@       </tspan>
+<tspan x="15" y="230">      =::  ==========-==-======**+*@*--::  </tspan>
+<tspan x="15" y="250">     #%@    @=:=====@==%%=======***        </tspan>
+<tspan x="15" y="270">            @   @==-@-:+*=======*@*        </tspan>
+<tspan x="15" y="290">            @@     ====@*::::=@@*@         </tspan>
+<tspan x="15" y="310">                    =======%=@**   :       </tspan>
+<tspan x="15" y="330">                 ::* ======*#**@@-:        </tspan>
+<tspan x="15" y="350">                    =======**@             </tspan>
+<tspan x="15" y="370">                    @==*==*#-              </tspan>
+<tspan x="15" y="390">                  @+====#*@                </tspan>
+<tspan x="15" y="410">                   @===*%                  </tspan>
+<tspan x="15" y="430">                   ====*                   </tspan>
+<tspan x="15" y="450">                  @===-                    </tspan>
+<tspan x="15" y="470">                   ==+                     </tspan>
+<tspan x="15" y="490">                   ==*                     </tspan>
+<tspan x="15" y="510">                    =%                     </tspan>
+<tspan x="15" y="530">                     +                     </tspan>
 </text>
-<text x="550" y="30" fill="#c9d1d9">
-<tspan x="550" y="30">dmitrii@sukharev</tspan> -—————————————————————————————-—-
-<tspan x="550" y="50" class="cc">. </tspan><tspan class="key">Profession</tspan>:<tspan class="cc"> .......................................................................................................................... </tspan><tspan class="value">Unity Developer</tspan>
-<tspan x="550" y="70" class="cc">. </tspan><tspan class="key">Experience</tspan>:<tspan class="cc"> ................................................................................................. </tspan><tspan class="value">2+ years Unity, 3+ years QA</tspan>
-<tspan x="550" y="90" class="cc">. </tspan><tspan class="key">Location</tspan>:<tspan class="cc"> ................................................................................................................................ </tspan><tspan class="value">Tbilisi, Georgia</tspan>
-<tspan x="550" y="110" class="cc">. </tspan><tspan class="key">Enjoy</tspan>:<tspan class="cc"> ........................................................................ </tspan><tspan class="value">Programming, Games, Anime, Studing, Music</tspan>
-<tspan x="550" y="130" class="cc">. </tspan><tspan class="key">Tools</tspan>:<tspan class="cc"> ........................................................ </tspan><tspan class="value">Unity, Rider, Android Studio, Blender, Figma, Audacity</tspan>
-<tspan x="550" y="150" class="cc"> </tspan>
-<tspan x="550" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> .......................................................................................................... </tspan><tspan class="value">C#, Kotlin</tspan>
-<tspan x="550" y="190" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Spoken</tspan>:<tspan class="cc"> ................................................................. </tspan><tspan class="value">English, Russian, Japanese (learning)</tspan>
-<tspan x="550" y="210" class="cc"> </tspan>
-<tspan x="550" y="230" class="cc">. </tspan><tspan class="key">Tech</tspan>.<tspan class="key">Stack</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">VContainer, UniTask, R3, Addressables, DoTween/PrimeTween</tspan>
-<tspan x="550" y="250" class="cc">. </tspan><tspan class="key">Tech</tspan>.<tspan class="key">UI</tspan>:<tspan class="cc"> ..................................................................................................... </tspan><tspan class="value">uGUI, UI Toolkit, MVC, MVVM</tspan>
-<tspan x="550" y="270" class="cc">. </tspan><tspan class="key">Tech</tspan>.<tspan class="key">Other</tspan>:<tspan class="cc"> ............................................................................................ </tspan><tspan class="value">Git (GitLab, GitHub), Agile, Jira</tspan>
-<tspan x="550" y="290" class="cc">. </tspan><tspan class="key">Tech</tspan>.<tspan class="key">Advanced</tspan>:<tspan class="cc"> ............................................................. </tspan><tspan class="value">DOTS, Netcode for Entities, Shader Graph</tspan>
-<tspan x="550" y="330">- Contact</tspan> -—————————————————————————————————-—-
-<tspan x="550" y="350" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ............................................................................................... </tspan><tspan class="value">dmitrii.sukharev.work@gmail.com</tspan>
-<tspan x="550" y="370" class="cc">. </tspan><tspan class="key">Discord</tspan>:<tspan class="cc"> ................................................................................................................................... </tspan><tspan class="value">lyublyu_deda.</tspan>
-<tspan x="550" y="390" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> .................................................................. </tspan><tspan class="value">https://www.linkedin.com/in/dmitriisukharev/</tspan>
-<tspan x="550" y="410" class="cc">. </tspan><tspan class="key">Telegram</tspan>:<tspan class="cc"> ................................................................................................................ </tspan><tspan class="value">https://t.me/dattebau</tspan>
-<tspan x="550" y="450">- Projects</tspan> -—————————————————————————————————-—-
-<tspan x="550" y="470" class="cc">. </tspan><tspan class="key">Loop land AI</tspan>:<tspan class="cc"> ............................................................... </tspan><tspan class="value">AI Language Learning (Spaced Repetition)</tspan>
-<tspan x="550" y="490" class="cc"> </tspan><tspan class="cc">    └─ </tspan><tspan class="value">github.com/hurriCase/interval-ai</tspan>
-<tspan x="550" y="510" class="cc">. </tspan><tspan class="key">Dungeon Royal</tspan>:<tspan class="cc"> .......................................................................................... </tspan><tspan class="value">Roguelike on Google Play</tspan>
-<tspan x="550" y="530" class="cc"> </tspan><tspan class="cc">    └─ </tspan><tspan class="value">play.google.com/store/apps/details?id=com.firsttry.dungeonroyale</tspan>
+<text x="480" y="30" fill="#c9d1d9">
+<tspan x="480" y="30">dmitrii@sukharev</tspan> -——————————————————————————————————-—-
+<tspan x="480" y="50" class="cc">. </tspan><tspan class="key">Profession</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">Unity Developer</tspan>
+<tspan x="480" y="70" class="cc">. </tspan><tspan class="key">Experience</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">2+ years Unity, 3+ years QA</tspan>
+<tspan x="480" y="90" class="cc">. </tspan><tspan class="key">Location</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">Tbilisi, Georgia</tspan>
+<tspan x="480" y="110" class="cc">. </tspan><tspan class="key">Enjoy</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">Programming, Games, Anime, Music</tspan>
+<tspan x="480" y="130" class="cc">. </tspan><tspan class="key">Tools</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">Rider, Android Studio, Blender, Figma</tspan>
+<tspan x="480" y="150" class="cc"> </tspan>
+<tspan x="480" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">C#, Kotlin</tspan>
+<tspan x="480" y="190" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Spoken</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">English, Russian</tspan>
+<tspan x="480" y="210" class="cc"> </tspan>
+<tspan x="480" y="230" class="cc">. </tspan><tspan class="key">Tech</tspan>.<tspan class="key">Stack</tspan>:<tspan class="cc">.... </tspan><tspan class="value">DI, UniTask, R3, Addressables, Tweens</tspan>
+<tspan x="480" y="250" class="cc">. </tspan><tspan class="key">Tech</tspan>.<tspan class="key">UI</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">uGUI, UI Toolkit, MVC, MVVM</tspan>
+<tspan x="480" y="270" class="cc">. </tspan><tspan class="key">Tech</tspan>.<tspan class="key">Other</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">Git (GitLab, GitHub), Agile, Jira</tspan>
+<tspan x="480" y="290" class="cc">. </tspan><tspan class="key">Tech</tspan>.<tspan class="key">Advanced</tspan>:<tspan class="cc"> .. </tspan><tspan class="value">DOTS, Netcode for Entities, Shaders</tspan>
+<tspan x="480" y="330">- Contact</tspan> -—————————————————————————————————————————-—-
+<tspan x="480" y="350" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value"><tspan class="value"><a xlink:href="mailto:dmitrii.sukharev.work@gmail.com">dmitrii.sukharev.work@gmail.com</a></tspan></tspan>
+<tspan x="480" y="370" class="cc">. </tspan><tspan class="key">Discord</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">lyublyu_deda.</tspan>
+<tspan x="480" y="390" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value"><tspan class="value"><a xlink:href="https://www.linkedin.com/in/dmitriisukharev/" target="_blank">linkedin.com/in/dmitriisukharev</a></tspan></tspan>
+<tspan x="480" y="410" class="cc">. </tspan><tspan class="key">Telegram</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="value"><tspan class="value"><a xlink:href="https://t.me/dattebau" target="_blank">t.me/dattebau</a></tspan></tspan>
+<tspan x="480" y="450">- Projects</tspan> -————————————————————————————————————————-—-
+<tspan x="480" y="470" class="cc">. </tspan><tspan class="key">Loop Lang AI</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value"><a xlink:href="https://github.com/hurriCase/looplang-ai" target="_blank">AI Language Learning</a></tspan>
+<tspan x="480" y="490" class="cc">. </tspan><tspan class="key">Dungeon Royal</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value"><a xlink:href="https://play.google.com/store/apps/details?id=com.firsttry.dungeonroyale" target="_blank">Roguelike on Google Play</a></tspan>
+<tspan x="480" y="510" class="cc">. </tspan><tspan class="key">Utils</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value"><a xlink:href="https://github.com/hurriCase/custom-utils" target="_blank">Open-source utilities</a></tspan>
 </text>
 </svg>
